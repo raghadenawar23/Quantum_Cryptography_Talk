@@ -71,4 +71,4 @@ Released under the [MIT License](LICENSE).
 
 Talk and notebook by Raghade Nawar. The slides use a Slidesgo template; see the credits on the last slide.
 
-Contact: [add email]
+Contact: [raghadenawwar@gmail.com]
